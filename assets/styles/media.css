@@ -67,14 +67,37 @@ main {
     background-color: orange;
     padding: 20px;
 }
+/* MOBILE FERST */
+/* @media screen and (min-width: 576px) {
 
-@media screen {
+}
+@media screen and (min-width: 768px) {
+
+}
+@media screen and (min-width: 992px) {
+
+} */
+
+    /* DESKTOP FIRST */
+/* @media screen and (max-width: 1400px) {
     .logo {
         font-style: italic;
     }
 }
 
-@media screen and (min-width: 800px),
+@media screen and (max-width: 1200px) {
+    .logo {
+        font-style: italic;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .logo {
+        font-style: italic;
+    }
+} */
+
+@media screen and (min-width: 576px),
 print {
     .article {
         background-color: red;
