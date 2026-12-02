@@ -10,13 +10,26 @@
 </head>
 
 <body>
-    <picture>
+    <!-- <picture>
         <source srcset="assets/images/4.jpg" type="image/jpeg" media="(min-width:768px)" />
         <source srcset="assets/images/44.jpg" media="(max-width:768px)" />
         <source srcset="assets/images/444.webp" type="image/webp" media="(max-width:768px)" />
         <img class="img" src="./assets/images/4.jpg" alt="4k picture" />
+    </picture> -->
+
+    <!-- Спомощью picture отобразить в зависимости от размера 
+    экрана 3 любых ваших картинок на выбор -->
+
+    <picture class="wrapper">
+        <source class="images" srcset="assets/images/8.jpg" type="image/jpeg" media="(max-width: 576px)" />
+        <source srcset="assets/images/88.webp" type="image/webp" media="(min-width: 992px)" />
+        <source srcset="assets/images/888.jpeg" type="image/jpeg" media="(min-width: 577px)" />
+        <img class="images" src="./assets/images/8.jpg" alt="4k picture" />
     </picture>
 
+    <div class="wrapper">
+        <img src="assets/images/2.jpg" alt="image" class="img">
+    </div>
 
 
 

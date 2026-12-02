@@ -1,4 +1,17 @@
+.wrapper {
+    width: 400px;
+    height: 200px;
+}
+
 .img {
+    display: block;
     width: 100%;
+    height: inherit;
+    object-fit: cover;
+    object-position: center;
     /* height: 100vh; */
 }
+
+/* .images {
+    width: 100%;
+} */
