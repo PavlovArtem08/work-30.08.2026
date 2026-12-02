@@ -12,6 +12,16 @@
     /* height: 100vh; */
 }
 
+.text {
+    /* column-count: 3; */
+    column-width: 250px;
+    column-gap: 20px;
+    column-rule: 1px solid red;
+    columns: 250px 3;
+}
+
+
+
 /* .images {
     width: 100%;
 } */
